@@ -1,0 +1,164 @@
+/* NutriFy – Midnight Forest + Muted Sage theme
+   Visual-only stylesheet. Does not change API calls, routes, or data. */
+
+:root {
+  color-scheme: dark;
+  --ink: #E5EBDD;
+  --green: #A8C98A;
+  --green-dark: #C0D8A8;
+  --sage: #26382D;
+  --sage-soft: #2B4033;
+  --cream: #101A15;
+  --beige: #223329;
+  --olive: #A8C98A;
+  --muted: #A7B5A9;
+  --line: #35483B;
+  --paper: #1E3026;
+  --white: #E5EBDD;
+  --lime: #A8C98A;
+  --shadow-sm: 0 8px 22px rgba(0, 0, 0, .16);
+  --shadow-md: 0 16px 34px rgba(0, 0, 0, .22);
+}
+
+html, body, #root { min-height: 100%; background: #101A15 !important; color: #E5EBDD !important; }
+body { background: #101A15 !important; color: #E5EBDD !important; }
+
+/* Main surfaces */
+.page-wrap, .main-area, .app-shell { background: #101A15 !important; color: #E5EBDD !important; }
+.topbar { background: rgba(16, 26, 21, .94) !important; border-color: #35483B !important; color: #E5EBDD !important; }
+.sidebar { background: linear-gradient(180deg, #17251D 0%, #1B2B21 58%, #142119 100%) !important; border-color: #35483B !important; color: #E5EBDD !important; }
+.sidebar-note, .leaf-art { background: rgba(255,255,255,.045) !important; border-color: #35483B !important; }
+.nav-link { color: #B9C7BB !important; }
+.nav-link:hover { background: #26382D !important; color: #F0F4EC !important; }
+.nav-link.active { background: #A8C98A !important; color: #17251D !important; }
+.brand-mark, .avatar { background: #A8C98A !important; color: #17251D !important; }
+
+/* Typography */
+.page-intro h1, .welcome-row h1, .food-hero-header h1,
+.food-card-title h3, .track-entry-top h3, .profile-metric-tile strong,
+.profile-activity-card strong, .micronutrient-panel h3,
+.detail-calories strong, .admin-stats strong, .admin-food-cell b,
+.admin-table-row > b { color: #C0D8A8 !important; }
+.page-intro p, .welcome-row p, .food-hero-header p, .food-serving-meta,
+.topbar-subtitle, .user-chip-copy span, .journal-count,
+.detail-description, .profile-tip p { color: #A7B5A9 !important; }
+.eyebrow, .breadcrumb strong, .view-all, .panel-link, .hero-link,
+.back-link, .track-date-label { color: #A8C98A !important; }
+.breadcrumb, .crumb-slash, .nav-label { color: #829487 !important; }
+
+/* General cards, forms and panels */
+.food-filter-panel, .food-card, .track-date-bar, .track-entry-card,
+.profile-activity-card, .profile-metric-tile, .profile-tip,
+.admin-stats > div, .admin-table-wrap, .food-form-card,
+.dashboard-panel, .panel, .stat-card, .stat-tile, .chart-card,
+.table-card, .profile-card, .track-card, .empty-state,
+.auth-card, .auth-form-side, .detail-note, .micronutrient-panel,
+.food-detail-info, .food-detail-card, .food-detail-panel {
+  background: #1E3026 !important;
+  border-color: #35483B !important;
+  color: #E5EBDD !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+.track-summary, .profile-card, .admin-stats .admin-add-tile {
+  background: linear-gradient(135deg, #20372A 0%, #2B4033 100%) !important;
+  border-color: #3B5544 !important;
+  color: #E5EBDD !important;
+}
+.track-macros div, .stat-card, .stat-tile, .food-detail-card {
+  background-color: #2B4033 !important;
+}
+
+/* Food cards and food filters */
+.food-search, .food-search:focus-within, .admin-search-box,
+.track-date-bar input, .input-with-icon input, input, select, textarea {
+  background: #17271E !important;
+  color: #E5EBDD !important;
+  border-color: #405747 !important;
+}
+input::placeholder, textarea::placeholder, .food-search input::placeholder { color: #829487 !important; }
+.food-search input, .admin-search-box input { background: transparent !important; color: #E5EBDD !important; }
+.diet-segmented, .category-pill, .search-clear-btn, .date-step-btn,
+.today-jump-btn, .icon-button, .outline-button, .text-action {
+  background: #26382D !important;
+  color: #DCE8D5 !important;
+  border-color: #405747 !important;
+}
+.diet-seg-btn { color: #C0CDBF !important; }
+.diet-seg-btn.active, .category-pill.selected, .category-pill:hover,
+.primary-button, .topbar-log-cta, .today-jump-btn:hover,
+.date-step-btn:hover, .text-action:hover:not(:disabled):not(.preview-pill-btn) {
+  background: #A8C98A !important;
+  border-color: #A8C98A !important;
+  color: #17251D !important;
+}
+.primary-button:hover:not(:disabled), .topbar-log-cta:hover { background: #BBD6A0 !important; }
+.food-category { background: rgba(23, 37, 29, .92) !important; color: #DCE8D5 !important; }
+.food-open { background: #A8C98A !important; color: #17251D !important; }
+.food-image-wrap, .food-detail-photo, .track-entry-media { background: #26382D !important; }
+.food-card-title h3 a, .food-card-title h3 { color: #C0D8A8 !important; }
+.diet-veg, .track-entry-badge, .role-badge { background: #314A38 !important; color: #C8E0B5 !important; }
+.diet-nonveg { background: #4A302B !important; color: #F0B6A8 !important; }
+.macro-protein, .macro-carbs, .macro-fats,
+.detail-macro-card.tone-sage, .detail-macro-card.tone-lime,
+.detail-macro-card.tone-rose, .detail-macro-card.tone-cream {
+  background: #2B4033 !important;
+}
+.macro-chip span, .detail-macro-card span { color: #A7B5A9 !important; }
+.macro-chip b, .detail-macro-card b { color: #C0D8A8 !important; }
+.text-action.is-added { background: #314A38 !important; color: #C8E0B5 !important; border-color: #56745A !important; }
+
+/* Tracking page */
+.track-date-bar { background: #1E3026 !important; }
+.track-date-label { color: #BBD6A0 !important; }
+.track-date-bar input { background: #17271E !important; color: #E5EBDD !important; }
+.track-summary { color: #E5EBDD !important; }
+.track-total .eyebrow, .track-total > span:last-of-type,
+.track-total strong small, .track-macros span { color: #B5C7B4 !important; }
+.track-macros { border-color: #496151 !important; }
+.track-entry-card { background: #1E3026 !important; }
+.track-entry-top h3 { color: #C0D8A8 !important; }
+
+/* Dashboard */
+.dashboard-hero { border: 1px solid #405747 !important; }
+.dashboard-panel, .dashboard-section, .dashboard-stat-card,
+.dashboard-chart-card, .dashboard-quick-card { background-color: #1E3026 !important; border-color: #35483B !important; color: #E5EBDD !important; }
+.hero-live-kcal, .hero-cta { background: #A8C98A !important; color: #17251D !important; }
+
+/* Admin and add-food screens */
+.admin-stats > div, .admin-table-wrap, .food-form-card { background: #1E3026 !important; border-color: #35483B !important; }
+.admin-stat-icon, .form-section-title > span { background: #314A38 !important; color: #C8E0B5 !important; }
+.admin-search-box { background: #17271E !important; color: #A7B5A9 !important; }
+.admin-table-row { color: #B8C5B9 !important; border-color: #35483B !important; }
+.admin-food-cell img { background: #26382D !important; }
+.role-badge.role-admin { background: #A8C98A !important; color: #17251D !important; }
+
+/* Profile */
+.profile-card { background: linear-gradient(135deg, #20372A 0%, #2B4033 100%) !important; }
+.profile-avatar { background: #A8C98A !important; color: #17251D !important; }
+.profile-detail { background: rgba(255,255,255,.08) !important; color: #E5EBDD !important; }
+.bmi-tag { background: #314A38 !important; color: #C8E0B5 !important; }
+.profile-notice { background: #3A3325 !important; border-color: #66563A !important; color: #E5D3A8 !important; }
+
+/* Login and registration */
+.auth-page, .auth-form-side { background: #101A15 !important; }
+.auth-card { background: #1E3026 !important; border-color: #35483B !important; }
+.auth-card h2 { color: #C0D8A8 !important; }
+.auth-card > .eyebrow, .auth-switch a { color: #A8C98A !important; }
+.auth-subtitle, .auth-switch { color: #A7B5A9 !important; }
+.auth-field label { color: #C3D1C3 !important; }
+.input-with-icon input { background: #17271E !important; color: #E5EBDD !important; border-color: #405747 !important; }
+.input-with-icon input:focus { background: #1A2D21 !important; border-color: #A8C98A !important; }
+.password-toggle-btn { color: #A8C98A !important; }
+.password-toggle-btn:hover { background: #314A38 !important; }
+.auth-footnote { border-color: #35483B !important; color: #829487 !important; }
+
+/* Notices, tables, borders and small details */
+.preview-notice, .success-message { background: #263D2E !important; border-color: #496B4D !important; color: #C8E0B5 !important; }
+.warning-notice { background: #3A3325 !important; border-color: #66563A !important; color: #E5D3A8 !important; }
+.form-error { background: #422B29 !important; border-color: #70433D !important; color: #F0B6A8 !important; }
+table, th, td, .admin-table-row { border-color: #35483B !important; }
+hr, .micronutrient-panel { border-color: #35483B !important; }
+
+@media (max-width: 760px) {
+  .mobile-menu-button { background: #A8C98A !important; color: #17251D !important; }
+}
